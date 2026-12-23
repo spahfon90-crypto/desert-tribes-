@@ -1,0 +1,8 @@
+طريقة رفع لعبة قبائل الصحراء واستخراج APK
+
+1. أنشئ مستودعًا في GitHub باسم: desert-tribes
+2. فك ضغط ملف ZIP، ولا ترفع ملف ZIP نفسه.
+3. ارفع محتويات المجلد كما هي: tribes.html وملفي الطريقة ومجلد resources ومجلد .github
+4. تأكد أن icon.png وsplash.png داخل resources، وأن build-apk.yml داخل .github/workflows
+5. من تبويب Actions شغّل: Build Tribes APK ثم Run workflow
+6. بعد نجاح البناء نزّل tribes-apk وثبّت app-debug.apk على جوالك.
